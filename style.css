@@ -1,0 +1,15 @@
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #ddd;
+}
+
+li {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+li.active {
+  background-color: #e0e0e0;
+}
